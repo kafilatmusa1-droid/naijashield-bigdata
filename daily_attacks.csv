@@ -1,0 +1,31 @@
+event_date,attack_family,flows
+2026-01-05,Botnet,0
+2026-01-05,Credential Brute-force,3516
+2026-01-05,Denial of Service,0
+2026-01-05,Other (Infiltration/Heartbleed),0
+2026-01-05,Reconnaissance,0
+2026-01-05,Web Application Attack,0
+2026-01-06,Botnet,0
+2026-01-06,Credential Brute-force,10316
+2026-01-06,Denial of Service,88627
+2026-01-06,Other (Infiltration/Heartbleed),0
+2026-01-06,Reconnaissance,0
+2026-01-06,Web Application Attack,0
+2026-01-07,Botnet,0
+2026-01-07,Credential Brute-force,0
+2026-01-07,Denial of Service,163084
+2026-01-07,Other (Infiltration/Heartbleed),11
+2026-01-07,Reconnaissance,0
+2026-01-07,Web Application Attack,0
+2026-01-08,Botnet,1527
+2026-01-08,Credential Brute-force,0
+2026-01-08,Denial of Service,0
+2026-01-08,Other (Infiltration/Heartbleed),36
+2026-01-08,Reconnaissance,0
+2026-01-08,Web Application Attack,2180
+2026-01-09,Botnet,429
+2026-01-09,Credential Brute-force,0
+2026-01-09,Denial of Service,128025
+2026-01-09,Other (Infiltration/Heartbleed),0
+2026-01-09,Reconnaissance,158804
+2026-01-09,Web Application Attack,0

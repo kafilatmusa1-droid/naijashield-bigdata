@@ -1,0 +1,6 @@
+gradio
+model2vec
+scikit-learn==1.9.1
+scipy
+numpy
+joblib
