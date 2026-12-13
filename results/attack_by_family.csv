@@ -1,0 +1,8 @@
+attack_family,flows
+Benign,2271122
+Denial of Service,379736
+Reconnaissance,158804
+Credential Brute-force,13832
+Web Application Attack,2180
+Botnet,1956
+Other (Infiltration/Heartbleed),47

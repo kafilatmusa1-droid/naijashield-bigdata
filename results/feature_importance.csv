@@ -1,0 +1,11 @@
+feature,importance
+min_packet_length,0.072242
+average_packet_size,0.071246
+flow_id,0.051935
+destination_port,0.050006
+packet_length_variance,0.044258
+init_win_bytes_forward,0.043191
+avg_bwd_segment_size,0.040286
+bwd_packet_length_std,0.037704
+bwd_packet_length_mean,0.0374
+bwd_packet_length_max,0.036677
